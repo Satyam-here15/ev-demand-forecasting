@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.keras
+*.h5
+*.png
+data/ev_macro_data.csv
+.env
+venv/
+env/
